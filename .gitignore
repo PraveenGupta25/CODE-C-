@@ -1,0 +1,9 @@
+*.exe
+*.out
+*.o
+*.obj
+*.ilk
+*.pdb
+*.class
+.vscode/
+tempCodeRunnerFile.cpp
